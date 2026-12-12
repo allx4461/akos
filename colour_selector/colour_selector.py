@@ -23,7 +23,7 @@ def click_target(pixels):
     pyautogui.click()
 
 
-def main():
+def main():#
     was_present = False
     last_click = 0.0
 
